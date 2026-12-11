@@ -17,7 +17,7 @@ The $99 analysis of an existing genome went live with Stripe checkout on Decembe
 ## How it fits together
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph Customer
     Site[Public site<br/>catalog, sample report, Ask Gene]
     Account[Customer account]
